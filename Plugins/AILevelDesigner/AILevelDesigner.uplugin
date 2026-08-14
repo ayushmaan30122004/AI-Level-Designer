@@ -1,0 +1,18 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "0.1.0",
+    "FriendlyName": "AI Level Designer",
+    "Description": "AI-powered level design tools for Unreal Engine.",
+    "Category": "Editor",
+    "CreatedBy": "AI Level Designer",
+    "CanContainContent": true,
+    "IsBetaVersion": true,
+    "Modules": [
+        {
+            "Name": "AILevelDesignerEditor",
+        "Type": "Editor",
+        "LoadingPhase": "Default"
+        }
+    ]
+}
